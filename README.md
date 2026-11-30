@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/swamyrayudu/dsa/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/swamyrayudu/dsa/tree/master/0213-house-robber-ii) |
 | [0268-missing-number](https://github.com/swamyrayudu/dsa/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/swamyrayudu/dsa/tree/master/0455-assign-cookies) |
 | [0542-01-matrix](https://github.com/swamyrayudu/dsa/tree/master/0542-01-matrix) |
 | [0646-maximum-length-of-pair-chain](https://github.com/swamyrayudu/dsa/tree/master/0646-maximum-length-of-pair-chain) |
 | [0733-flood-fill](https://github.com/swamyrayudu/dsa/tree/master/0733-flood-fill) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/swamyrayudu/dsa/tree/master/0455-assign-cookies) |
 | [0646-maximum-length-of-pair-chain](https://github.com/swamyrayudu/dsa/tree/master/0646-maximum-length-of-pair-chain) |
 | [1833-maximum-ice-cream-bars](https://github.com/swamyrayudu/dsa/tree/master/1833-maximum-ice-cream-bars) |
 | [1927-sum-game](https://github.com/swamyrayudu/dsa/tree/master/1927-sum-game) |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/swamyrayudu/dsa/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/swamyrayudu/dsa/tree/master/0455-assign-cookies) |
 | [0646-maximum-length-of-pair-chain](https://github.com/swamyrayudu/dsa/tree/master/0646-maximum-length-of-pair-chain) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/swamyrayudu/dsa/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1833-maximum-ice-cream-bars](https://github.com/swamyrayudu/dsa/tree/master/1833-maximum-ice-cream-bars) |
@@ -215,4 +218,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/swamyrayudu/dsa/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/swamyrayudu/dsa/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/swamyrayudu/dsa/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
