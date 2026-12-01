@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/swamyrayudu/dsa/tree/master/0733-flood-fill) |
 | [0740-delete-and-earn](https://github.com/swamyrayudu/dsa/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/swamyrayudu/dsa/tree/master/0746-min-cost-climbing-stairs) |
+| [0860-lemonade-change](https://github.com/swamyrayudu/dsa/tree/master/0860-lemonade-change) |
 | [0918-maximum-sum-circular-subarray](https://github.com/swamyrayudu/dsa/tree/master/0918-maximum-sum-circular-subarray) |
 | [0994-rotting-oranges](https://github.com/swamyrayudu/dsa/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/swamyrayudu/dsa/tree/master/1020-number-of-enclaves) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/swamyrayudu/dsa/tree/master/0455-assign-cookies) |
 | [0646-maximum-length-of-pair-chain](https://github.com/swamyrayudu/dsa/tree/master/0646-maximum-length-of-pair-chain) |
+| [0860-lemonade-change](https://github.com/swamyrayudu/dsa/tree/master/0860-lemonade-change) |
 | [1833-maximum-ice-cream-bars](https://github.com/swamyrayudu/dsa/tree/master/1833-maximum-ice-cream-bars) |
 | [1927-sum-game](https://github.com/swamyrayudu/dsa/tree/master/1927-sum-game) |
 ## Sorting
