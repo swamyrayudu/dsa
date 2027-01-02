@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/swamyrayudu/dsa/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/swamyrayudu/dsa/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/swamyrayudu/dsa/tree/master/0860-lemonade-change) |
+| [0875-koko-eating-bananas](https://github.com/swamyrayudu/dsa/tree/master/0875-koko-eating-bananas) |
 | [0918-maximum-sum-circular-subarray](https://github.com/swamyrayudu/dsa/tree/master/0918-maximum-sum-circular-subarray) |
 | [0994-rotting-oranges](https://github.com/swamyrayudu/dsa/tree/master/0994-rotting-oranges) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/swamyrayudu/dsa/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/swamyrayudu/dsa/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/swamyrayudu/dsa/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0875-koko-eating-bananas](https://github.com/swamyrayudu/dsa/tree/master/0875-koko-eating-bananas) |
 ## Two Pointers
 |  |
 | ------- |
